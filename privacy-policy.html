@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Life Search Engine</title>
+  <title>Privacy Policy — Pixora</title>
   <style>
     :root {
       --bg: #0f0f0f;
@@ -123,6 +123,7 @@
       border-collapse: collapse;
       margin-top: 1rem;
       font-size: 0.9rem;
+      table-layout: fixed;
     }
 
     .permission-table th {
@@ -150,7 +151,6 @@
       font-family: 'SF Mono', 'Fira Code', monospace;
       font-size: 0.82rem;
       color: var(--accent);
-      white-space: nowrap;
     }
 
     .badge-local {
@@ -164,6 +164,31 @@
       padding: 0.15rem 0.5rem;
       border-radius: 3px;
       margin-left: 0.4rem;
+      white-space: nowrap;
+    }
+
+    /* Mobile fix: keep each permission's reason on a single line */
+    @media (max-width: 480px) {
+      .permission-table {
+        font-size: 0.78rem;
+      }
+      .permission-table th,
+      .permission-table td {
+        padding: 0.6rem 0.4rem;
+      }
+      .permission-table td:first-child {
+        font-size: 0.68rem;
+      }
+      .permission-table td:nth-child(2) {
+        white-space: nowrap;
+        overflow-x: auto;
+      }
+      .badge-local {
+        display: block;
+        width: fit-content;
+        margin-left: 0;
+        margin-top: 0.3rem;
+      }
     }
 
     /* Divider */
@@ -208,16 +233,16 @@
     <div class="header">
       <div class="app-badge">Android App</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Life Search Engine &nbsp;·&nbsp; Last updated: June 29, 2026</p>
+      <p class="meta">Pixora &nbsp;·&nbsp; Last updated: June 29, 2026</p>
     </div>
 
     <div class="statement">
-      <strong>Your data never leaves your device.</strong> Life Search Engine works entirely offline and locally. We do not collect, transmit, store, or share any personal information, photos, or usage data — ever.
+      <strong>Your data never leaves your device.</strong> Pixora works entirely offline and locally. We do not collect, transmit, store, or share any personal information, photos, or usage data — ever.
     </div>
 
     <div class="section">
       <h2>What This App Does</h2>
-      <p>Life Search Engine is a local photo gallery and search application for Android. It indexes photos already stored on your device and lets you search them using text labels and OCR (Optical Character Recognition). All processing happens entirely on your device using on-device machine learning — no internet connection is required or used.</p>
+      <p>Pixora is a local photo gallery and search application for Android. It indexes photos already stored on your device and lets you search them using text labels and OCR (Optical Character Recognition). All processing happens entirely on your device using on-device machine learning — no internet connection is required or used.</p>
     </div>
 
     <div class="section">
@@ -229,6 +254,10 @@
     <div class="section">
       <h2>Android Permissions Used</h2>
       <table class="permission-table">
+        <colgroup>
+          <col style="width: 42%;">
+          <col style="width: 58%;">
+        </colgroup>
         <thead>
           <tr>
             <th>Permission</th>
@@ -238,15 +267,15 @@
         <tbody>
           <tr>
             <td>READ_MEDIA_IMAGES <span class="badge-local">local only</span></td>
-            <td>Read photos from your device gallery for indexing and display. Photos are never sent anywhere.</td>
+            <td>Access & analyze photos</td>
           </tr>
           <tr>
             <td>READ_MEDIA_VIDEO <span class="badge-local">local only</span></td>
-            <td>Read video files from your device for display in the gallery. Videos are never sent anywhere.</td>
+            <td>Access & display videos</td>
           </tr>
           <tr>
             <td>READ_EXTERNAL_STORAGE <span class="badge-local">local only</span></td>
-            <td>Required on Android 9 and below to access media files. Same scope — local only.</td>
+            <td>For older Android versions</td>
           </tr>
         </tbody>
       </table>
@@ -259,7 +288,7 @@
 
     <div class="section">
       <h2>Third-Party Services</h2>
-      <p>Life Search Engine does not integrate any third-party analytics, advertising, crash reporting, or tracking services. There are no SDKs in the app that collect user data.</p>
+      <p>Pixora does not integrate any third-party analytics, advertising, crash reporting, or tracking services. There are no SDKs in the app that collect user data.</p>
     </div>
 
     <div class="section">
@@ -283,12 +312,12 @@
       <h2>Contact</h2>
       <div class="contact-box">
         <p>Questions about this privacy policy? Reach out:</p>
-        <p style="margin-top: 0.6rem;">📧 <a href="mailto:your@email.com">jihatoijn3@email.com</a></p>
+        <p style="margin-top: 0.6rem;">📧 <a href="mailto:jihatoijn3@email.com">jihatoijn3@email.com</a></p>
       </div>
     </div>
 
     <div class="footer">
-      © 2026 Life Search Engine. All rights reserved.
+      © 2026 Pixora. All rights reserved.
     </div>
 
   </div>
